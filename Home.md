@@ -31,7 +31,7 @@
 ![Burp6](https://github.com/user-attachments/assets/555764a0-6d5f-492e-89c6-a07f74da57b0)
 ![Burp7](https://github.com/user-attachments/assets/3df60eb5-b1f1-423c-9bcf-eb75fa0d76c7)
 ![Burp8](https://github.com/user-attachments/assets/31397774-a911-499f-a78f-f096d48e6a8d)
-![firewall1](https://github.com/user-attachments/assets/afb70099-c287-407a-a332-7641672b0cf2)
+![firewall1](https://github.com/user-attachments/assets/4c28591c-fdac-48c5-9047-bd496dc0b3cd)
 ![firewall2](https://github.com/user-attachments/assets/339762f5-475a-4bf4-bab3-f4743ae79571)
 ![firewall3](https://github.com/user-attachments/assets/dcec470e-0661-4bda-9974-1bc6d3a7f9db)
 ![firewall4](https://github.com/user-attachments/assets/cd364c55-7064-40bc-9df8-bd4a16442b39)
